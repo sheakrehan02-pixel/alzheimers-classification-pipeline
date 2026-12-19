@@ -1,0 +1,4 @@
+age,sex,Ethnicity,EducationLevel,BMI,Smoking,AlcoholConsumption,PhysicalActivity,DietQuality,SleepQuality,FamilyHistoryAlzheimers,CardiovascularDisease,Diabetes,Depression,HeadInjury,Hypertension,SystolicBP,DiastolicBP,CholesterolTotal,CholesterolLDL,CholesterolHDL,CholesterolTriglycerides,MMSE,FunctionalAssessment,MemoryComplaints,BehavioralProblems,ADL,Confusion,Disorientation,PersonalityChanges,DifficultyCompletingTasks,Forgetfulness,diagnosis
+# Current project schema for the adapted public Kaggle Alzheimer's CSV
+# diagnosis: 0 = No Alzheimer's, 1 = Alzheimer's
+# This file contains headers only. Use data/alzheimers_disease_data_adapted.csv to run the pipeline.
