@@ -1,0 +1,59 @@
+{
+  "people": 174,
+  "with_alzheimers": 89,
+  "models": {
+    "Stopwatch, 1 number": {
+      "auc": 0.9066490416391275,
+      "auc_low": 0.8625648197875643,
+      "auc_high": 0.9451886115892141,
+      "accuracy": 0.8172413793103448
+    },
+    "25 task times": {
+      "auc": 0.9489094514210178,
+      "auc_low": 0.9222063146923519,
+      "auc_high": 0.9758014714671428,
+      "accuracy": 0.8563218390804599
+    },
+    "All 450, logistic regression": {
+      "auc": 0.9374223397224059,
+      "auc_low": 0.9054768163233652,
+      "auc_high": 0.9671692371727807,
+      "accuracy": 0.8327586206896553
+    },
+    "All 450, random forest": {
+      "auc": 0.9602709847984137,
+      "auc_low": 0.9385518114236753,
+      "auc_high": 0.9834862276234578,
+      "accuracy": 0.8827586206896552
+    },
+    "No timing (375), random forest": {
+      "auc": 0.9493985459352281,
+      "auc_low": 0.9273801892551893,
+      "auc_high": 0.9781943740853316,
+      "accuracy": 0.8701149425287357
+    }
+  },
+  "forest_minus_stopwatch_auc": [
+    0.05616821249357571,
+    0.025773113063513292,
+    0.09216717259013762
+  ],
+  "typical_seconds_per_task": {
+    "alzheimers": 17.33577425858692,
+    "healthy": 11.102766325469663
+  },
+  "feature_selection": {
+    "real_labels": {
+      "chosen_inside_folds": 0.8275862068965518,
+      "chosen_on_everyone_first": 0.8580459770114943
+    },
+    "shuffled_labels": {
+      "chosen_inside_folds": 0.5080459770114943,
+      "chosen_on_everyone_first": 0.644971264367816
+    },
+    "shuffled_max": {
+      "chosen_inside_folds": 0.6120689655172413,
+      "chosen_on_everyone_first": 0.7270114942528736
+    }
+  }
+}
