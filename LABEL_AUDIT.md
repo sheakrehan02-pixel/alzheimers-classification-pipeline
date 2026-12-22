@@ -35,6 +35,14 @@ The cut-offs are searched on the training split only, then scored once on the te
 - **The other 27 columns are decoration.** Age, family history, cholesterol and the rest carry almost no information about the label here. In real people, age and family history matter a great deal.
 - **Feature importance shows the rule, not biology.** The five top features in `RESULTS.md` are exactly the five columns in the rule.
 
+## What others have found
+
+- [Chaudhari and colleagues (2026)](https://doi.org/10.62441/actainnovations.vi.2024) examined this same file. They concluded that it was generated rather than measured, and that the label looked like it was "built from thresholds on a few variables". They did not say which thresholds. This audit recovers them, and estimates how many rows break the rule.
+- [Gibson, White, Collins and Barnett (2026)](https://doi.org/10.1186/s12916-026-04981-y) traced two other Kaggle datasets, on stroke and diabetes, into published prediction models. Several of those papers have since been retracted.
+- A full-text search of OpenAlex on December 21, 2026 found 53 works that mention this dataset's author together with Alzheimer's and Kaggle. That is an upper estimate of how many used this file, because the papers have not been read one by one.
+
+No earlier work stating the exact rule turned up in that search. It may still exist, for example in a Kaggle notebook.
+
 ## What this does not show
 
 - The dataset's author has not confirmed the rule. It is inferred from the data.
