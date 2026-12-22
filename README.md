@@ -6,6 +6,14 @@ This is a work-in-progress Python machine learning project. It trains and evalua
 
 It is a learning / portfolio project for practicing an end-to-end ML workflow: data checks, preprocessing, model training, evaluation, and interpretation. It is **not** a clinical tool, **not** an ADNI study, and **not** a blood-brain barrier biomarker model.
 
+## Main finding
+
+**The diagnosis label follows one short rule.** Two or more warning signs plus an MMSE below 24 reproduces 95.6% of held-out labels, slightly more than a random forest using all 32 columns (94.9%). Models that score around 95% on this popular dataset are rediscovering that rule.
+
+![The label switches on at two signs plus a low MMSE](results/label_audit.png)
+
+Full write-up: [LABEL_AUDIT.md](LABEL_AUDIT.md)
+
 ## What this project currently does
 
 - Loads a CSV of 2,149 synthetic patient-like rows
@@ -15,6 +23,7 @@ It is a learning / portfolio project for practicing an end-to-end ML workflow: d
 - Trains logistic regression and a random forest
 - Reports accuracy, F1, ROC-AUC, cross-validation, and bootstrap confidence intervals
 - Runs a feature-set ablation so the accuracy number can be interpreted honestly
+- Audits the label itself and recovers the rule behind it
 - Saves plots and metrics under `results/`
 
 ## Current dataset
@@ -51,9 +60,12 @@ See [YOUR_DATA_GUIDE.md](YOUR_DATA_GUIDE.md) and [DATA_REQUIREMENTS.md](DATA_REQ
 │   ├── train.py
 │   ├── evaluate.py
 │   ├── ablation.py
+│   ├── label_audit.py
 │   └── explain.py
+├── tests/
 ├── results/
 ├── main.py
+├── LABEL_AUDIT.md
 ├── RESULTS.md
 ├── RESEARCH_MODE.md
 ├── NEXT_STEPS.md
@@ -79,6 +91,13 @@ If Matplotlib cannot write its config directory:
 ```bash
 export MPLCONFIGDIR="$(pwd)/.mplconfig"
 python main.py --data-path data/alzheimers_disease_data_adapted.csv --research
+```
+
+Label audit and tests:
+
+```bash
+python src/label_audit.py
+pytest -q
 ```
 
 ## How to read the current results
@@ -109,7 +128,7 @@ See [NEXT_STEPS.md](NEXT_STEPS.md). The short version:
 
 ## Resume-safe description
 
-> Actively building a Python ML pipeline for binary classification on a public synthetic Alzheimer's dataset, including preprocessing, logistic regression and random forest models, cross-validation, ablation checks, and evaluation plots.
+> Audited a public synthetic Alzheimer's dataset and recovered the rule behind its labels: a five-column rule matched 95.6% of held-out rows, versus 94.9% for a random forest on all 32 columns. Built the supporting Python pipeline with cross-validation, ablation, bootstrap intervals, and tests.
 
 ## Disclaimer
 

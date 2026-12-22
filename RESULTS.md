@@ -29,6 +29,10 @@ This is the more important table.
 
 The cognitive-only model matches or slightly beats the full model. The risk/lab/lifestyle model is near chance.
 
+## Why the scores stop near 95%
+
+The label itself follows a five-column rule with about 4% random-looking exceptions. See [LABEL_AUDIT.md](LABEL_AUDIT.md).
+
 ## What the random forest is using
 
 Top features by impurity importance:

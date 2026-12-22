@@ -1,0 +1,26 @@
+{
+  "rule": {
+    "f_cut": 5.0,
+    "a_cut": 5.0,
+    "m_cut": 24.0,
+    "k": 2
+  },
+  "n_train": 1719,
+  "n_test": 430,
+  "rule_train_accuracy": 0.9569517161140197,
+  "rule_test_accuracy": 0.9558139534883721,
+  "rule_test_accuracy_ci95": [
+    0.9320227183306014,
+    0.9715328650897068
+  ],
+  "forest_test_accuracy": 0.9488372093023256,
+  "rows_breaking_rule": 93,
+  "share_breaking_rule": 0.043275942298743604,
+  "share_breaking_when_rule_says_0": 0.04107648725212465,
+  "share_breaking_when_rule_says_1": 0.04748982360922659,
+  "auc_predicting_broken_rows": 0.534250658968244,
+  "auc_predicting_broken_rows_ci95": [
+    0.4752315490574879,
+    0.5997129179757222
+  ]
+}
